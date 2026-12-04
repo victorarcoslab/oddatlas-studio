@@ -1,6 +1,6 @@
 # Branding — Odd Atlas
-- Nome: **Odd Atlas**. Handle sugerido no YouTube: @OddAtlasHQ (reservas: @OddAtlas, @TheOddAtlas). TikTok: @oddatlashq.
-  Disponibilidade dos @ não pôde ser conferida da nuvem; busca na web em 2026-12-01 não achou canal com esse nome.
+- Nome: **Odd Atlas**. Canal no YouTube (criado em 2026-12-04): @OddAtlasShow, ID UCA6gnIiYdsR9n5GdiR9Hosg. TikTok: @oddatlashq.
+  Repositório: github.com/victorarcoslab/oddatlas-studio (público).
 - Conceito: geografia estranha explicada no mapa: fronteiras, enclaves, lugares e mapas curiosos (molde "Every X explained" + mapas geopolíticos, sem política).
 - perfil-oficial.png: 1000x1000, seguro para recorte circular. banner-youtube.png: 2560x1440, texto na área segura.
 - Paleta: fundo #96C8D0, contorno #24221E, destaque #E85C3E, corpo #F6ECCE, enfeite #287888. Fontes e estilo: criador-de-videos/quadro/estilos.py.
