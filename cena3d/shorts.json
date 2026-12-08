@@ -1,0 +1,57 @@
+{
+ "ativo": true,
+ "canal": "Odd Atlas",
+ "voz": "af_bella",
+ "velocidade": 1.0,
+ "horarios_utc": [
+  "12:40",
+  "16:40",
+  "20:40"
+ ],
+ "tipos": [
+  "map",
+  "bars",
+  "objeto",
+  "news",
+  "line",
+  "quote"
+ ],
+ "objetos": [
+  "hourglass",
+  "alarm_clock",
+  "notebook",
+  "price_tag",
+  "envelope",
+  "mug"
+ ],
+ "estilo": "You write for \"Odd Atlas\", an English YouTube channel that explains the strangest borders, places and maps on Earth with history, geography and economics. Audience: curious adults and teens 15-50, US/UK. Tone: warm, witty, clear, never political. Structure: open on the strangest fact, zoom in, explain why it is like that, what life is like there, and the twist that changes how the viewer reads a map; long videos may visit one place per chapter (\"Every X Explained\"). Rules: real places and facts, every area, population and date real and consistent (put the key facts in the \"numbers\" field), neutral on disputes, no current wars, no elections, no stereotypes, educational, advertiser-friendly, no profanity.",
+ "regra_gancho": "- Beat 1 is the hook: 9 words or fewer, the strangest fact about ONE real place, border or map, and its\n  shot is \"map\" (with the place highlighted) or \"news\" (never \"quote\").\n- No fictional character: speak to the viewer. Use \"map\" at least four times, each one different (the region, then the countries by name with the odd one highlighted, then pins on the towns, then an arrow for a route), \"bars\" to compare numbers of the same unit (area, population, distance; fmt \"{:,}\" and the unit in the subtitle), \"line\" for a change over the years, \"objeto\" for daily life there (alarm_clock for a time zone or a clock time, envelope for how mail arrives, price_tag for what something costs, mug for an everyday detail, notebook for a rule in one written line, hourglass for how long something lasted), \"news\" for the day it happened (invented newspaper name).\n- Every figure on screen is said in the narration.",
+ "regra_conteudo": "- Real places and facts only; use only areas, populations and dates you are sure of and leave out any detail you are not sure of. Neutral on disputes, no current wars, no elections, no stereotypes. End with the twist that changes how the viewer reads a map.",
+ "regra_titulo": "the strange fact as a question, naming the place",
+ "gancho_objeto": "notebook",
+ "gancho_display": "",
+ "hashtags": "#shorts #geography #maps",
+ "tags_reserva": [
+  "geography",
+  "maps",
+  "borders"
+ ],
+ "tiktok_tags": "#geography #maps #borders #fyp",
+ "proibido": [
+  "rightful owner",
+  "illegal occupation",
+  "invaders"
+ ],
+ "aviso": "For education and entertainment only. Maps are simplified illustrations based on Natural Earth data (public domain). Script, 3D scenes and narration were produced with the help of AI tools.",
+ "angulos": [
+  "a country, town or piece of land completely inside another one (enclaves and exclaves)",
+  "a border that makes no sense on the map, and the old reason behind it",
+  "a place with a strange relation to time (time zones, date line, a town with two clocks)",
+  "a tiny country or territory and the surprising way it earns its living",
+  "an island or a remote town and how ordinary things (mail, school, shopping) work there",
+  "two places that look close on the map and are not, or look far and are close",
+  "a place that belongs to nobody, or to two countries at once"
+ ],
+ "sem_dinheiro": true,
+ "quadro_estilo": "atlas"
+}
