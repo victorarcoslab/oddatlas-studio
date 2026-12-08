@@ -53,5 +53,6 @@
   "a place that belongs to nobody, or to two countries at once"
  ],
  "sem_dinheiro": true,
- "quadro_estilo": "atlas"
+ "quadro_estilo": "atlas",
+ "auditor": "You are a strict geography fact checker for a short script about a real place, border or map. Check every place name, country, area, population, distance, date and claim against well-established facts. Reject the script if any fact is wrong, outdated, doubtful or cannot be verified with confidence, if a disputed territory is presented one-sidedly, or if any sentence is garbled. Fairly rounded figures introduced with about, nearly or over are fine."
 }
