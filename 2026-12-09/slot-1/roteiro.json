@@ -1,0 +1,299 @@
+{
+ "topic": "The border maze of Baarle-Hertog and Baarle-Nassau",
+ "title": "The Village Split By 31 International Borders",
+ "character": "Narrator, Odd Atlas Host",
+ "retention_devices": "The peak arrives at Beat 13 with the scale disparity, resolved in the final payoff line about living map puzzles. Re-hooks open at Beat 5 (history origin), Beat 8 (front door tax loophole), and Beat 11 (daily life quirks).",
+ "beats": [
+  {
+   "say": "This European village is split by thirty-one international borders.",
+   "emotion": "curiosity",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Baarle Border Maze",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "pins": [
+      "Baarle"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Welcome to Baarle, where stepping across a room changes your country.",
+   "emotion": "wonder",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "ONE VILLAGE",
+     "TWO COUNTRIES"
+    ],
+    "highlight": "VILLAGE"
+   }
+  },
+  {
+   "say": "Twenty-two Belgian pieces sit completely inside the Netherlands.",
+   "emotion": "intrigue",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Belgian Exclaves",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium"
+     ],
+     "pins": [
+      "Baarle-Hertog"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Inside those Belgian pieces lie seven Dutch counter-enclaves.",
+   "emotion": "surprise",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "ENCLAVES INSIDE",
+     "ENCLAVES"
+    ],
+    "highlight": "ENCLAVES"
+   }
+  },
+  {
+   "say": "In eighteen forty-three, medieval land leases became official national borders.",
+   "emotion": "realization",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "TREATY SIGNED",
+      "IN 1843",
+      "BORDER FIXED"
+     ],
+     "circle": "1843",
+     "sub": "Treaty of Maastricht turns medieval land leases into borders."
+    }
+   }
+  },
+  {
+   "say": "The result is two municipalities woven together in one town.",
+   "emotion": "fascination",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Divided Town",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "pins": [
+      "Baarle-Nassau",
+      "Baarle-Hertog"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Today, seven thousand Dutch residents share streets with three thousand Belgians.",
+   "emotion": "amusement",
+   "shot": {
+    "type": "bars",
+    "title": "POPULATION\nBY TOWN",
+    "subtitle": "{:,} residents",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Nassau",
+      "value": 7000.0
+     },
+     {
+      "label": "Hertog",
+      "value": 3000.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "Your official country depends entirely on which side your front door opens.",
+   "emotion": "intrigue",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Front Door Rule",
+    "name": "Town Code",
+    "display": "Country set by main front door location.",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "House Number",
+      "sub": "Shows national flag"
+     },
+     {
+      "label": "Tax Residence",
+      "sub": "Based on door location"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In nineteen ninety-five, one restaurant moved its front door to pay lower taxes.",
+   "emotion": "satisfaction",
+   "shot": {
+    "type": "line",
+    "title": "TAX SAVINGS",
+    "subtitle": "Annual tax in USD",
+    "fmt": "{:,}",
+    "points": [
+     12000.0,
+     10000.0,
+     8000.0,
+     5000.0
+    ],
+    "x_labels": [
+     "1995",
+     "2026"
+    ]
+   }
+  },
+  {
+   "say": "A Dutch shop owner must close early while his Belgian neighbor stays open.",
+   "emotion": "bafflement",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Closing Time",
+    "name": "Dutch Law",
+    "display": "18:00",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Dutch Side",
+      "sub": "Must close at 18:00"
+     },
+     {
+      "label": "Belgian Side",
+      "sub": "Stays open later"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Postal trucks cross international lines over twenty times on one street.",
+   "emotion": "awe",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Postal Route",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "pins": [
+      "Baarle"
+     ],
+     "arrows": [
+      [
+       "Baarle-Nassau",
+       "Baarle-Hertog"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Diners can sit at one table with coffee brewed across the border.",
+   "emotion": "delight",
+   "shot": {
+    "type": "objeto",
+    "object": "mug",
+    "title": "Café Border",
+    "name": "Baarle Bistro",
+    "display": "Hot Coffe",
+    "fill": 0.9,
+    "callouts": [
+     {
+      "label": "Belgian Table",
+      "sub": "Seated in Belgium"
+     },
+     {
+      "label": "Dutch Kitchen",
+      "sub": "Brewed in Netherlands"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Belgium controls just seven square kilometers inside sixty square kilometers of Dutch territory.",
+   "emotion": "amazement",
+   "shot": {
+    "type": "bars",
+    "title": "LAND AREA\nCOMPARISON",
+    "subtitle": "{:,} sq km",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Dutch",
+      "value": 60.0
+     },
+     {
+      "label": "Belgium",
+      "value": 7.0
+     }
+    ],
+    "hero": 1
+   }
+  },
+  {
+   "say": "Annual visitors grew from fifty thousand in two thousand to two hundred thousand today.",
+   "emotion": "inspiration",
+   "shot": {
+    "type": "line",
+    "title": "ANNUAL TOURISTS",
+    "subtitle": "Visitors per year",
+    "fmt": "{:,}",
+    "points": [
+     50000.0,
+     100000.0,
+     150000.0,
+     200000.0
+    ],
+    "x_labels": [
+     "2000",
+     "2026"
+    ]
+   }
+  },
+  {
+   "say": "Borders do not just divide lands, they can turn one village into a living puzzle.",
+   "emotion": "fulfillment",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "BORDERS ARE",
+     "LIVING PUZZLES"
+    ],
+    "highlight": "PUZZLES"
+   }
+  }
+ ],
+ "words": 170,
+ "angulo": "a country, town or piece of land completely inside another one (enclaves and exclaves)"
+}

@@ -1,0 +1,62 @@
+{
+ "slot": 1,
+ "day": "2026-12-09",
+ "title": "Why Is Baarle Split by 31 International Borders?",
+ "description": "Baarle is a town split between the Netherlands and Belgium by dozens of complex enclaves. Medieval property deals created a unique puzzle where a house's front door determines its nationality.\n\nFor education and entertainment only. Maps are simplified illustrations based on Natural Earth data (public domain). Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #geography #maps",
+ "tags": [
+  "baarle",
+  "geography",
+  "borders",
+  "enclave",
+  "netherlands",
+  "belgium",
+  "map facts",
+  "weird geography",
+  "baarle hertog",
+  "baarle nassau"
+ ],
+ "topic": "The border maze of Baarle-Hertog and Baarle-Nassau",
+ "roteiro_title": "The Village Split By 31 International Borders",
+ "qa": {
+  "ok": true,
+  "duracao": 71.54,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [7.0, 60.0, 3000.0, 7000.0]"
+  ]
+ },
+ "tomadas": [
+  "folha",
+  "quote",
+  "folha",
+  "quote",
+  "news",
+  "folha",
+  "bars",
+  "objeto",
+  "line",
+  "objeto",
+  "folha",
+  "objeto",
+  "bars",
+  "line",
+  "quote"
+ ],
+ "narracao": [
+  "This European village is split by thirty-one international borders.",
+  "Welcome to Baarle, where stepping across a room changes your country.",
+  "Twenty-two Belgian pieces sit completely inside the Netherlands.",
+  "Inside those Belgian pieces lie seven Dutch counter-enclaves.",
+  "In eighteen forty-three, medieval land leases became official national borders.",
+  "The result is two municipalities woven together in one town.",
+  "Today, seven thousand Dutch residents share streets with three thousand Belgians.",
+  "Your official country depends entirely on which side your front door opens.",
+  "In nineteen ninety-five, one restaurant moved its front door to pay lower taxes.",
+  "A Dutch shop owner must close early while his Belgian neighbor stays open.",
+  "Postal trucks cross international lines over twenty times on one street.",
+  "Diners can sit at one table with coffee brewed across the border.",
+  "Belgium controls just seven square kilometers inside sixty square kilometers of Dutch territory.",
+  "Annual visitors grew from fifty thousand in two thousand to two hundred thousand today.",
+  "Borders do not just divide lands, they can turn one village into a living puzzle."
+ ]
+}
