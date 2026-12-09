@@ -1,0 +1,56 @@
+{
+ "slot": 3,
+ "day": "2026-12-09",
+ "title": "How are the Diomede Islands 2.4 miles but 21 hours apart?",
+ "description": "The Diomede Islands sit just 2.4 miles apart in the Bering Strait, divided by the International Date Line. Looking across the water from Little Diomede means staring at a land living 21 hours in the future.\n\nFor education and entertainment only. Maps are simplified illustrations based on Natural Earth data (public domain). Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #geography #maps",
+ "tags": [
+  "diomede islands",
+  "bering strait",
+  "geography",
+  "international date line",
+  "us russia border",
+  "time zones",
+  "odd atlas",
+  "map facts",
+  "little diomede",
+  "big diomede"
+ ],
+ "topic": "The 24-hour time zone jump between Little Diomede and Big Diomede",
+ "roteiro_title": "The Islands Where Yesterday Is Only One Mile Away",
+ "qa": {
+  "ok": true,
+  "duracao": 64.92,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [25.0]"
+  ]
+ },
+ "tomadas": [
+  "folha",
+  "bars",
+  "folha",
+  "objeto",
+  "news",
+  "folha",
+  "objeto",
+  "quote",
+  "objeto",
+  "line",
+  "objeto",
+  "quote"
+ ],
+ "narracao": [
+  "These two islands are only 2.4 miles apart but 21 hours away.",
+  "They sit in the middle of the chilly Bering Strait, divided by history.",
+  "The International Date Line passes directly through the water between these frozen rocks.",
+  "Little Diomede is American soil, while Big Diomede belongs to the Russian federation.",
+  "In the winter, the ice forms a bridge connecting these two distinct worlds.",
+  "If you walked across that ice, you would cross the world's strangest border.",
+  "When it is Monday morning on the American side, it is Tuesday on Russia.",
+  "The total population on the American island is roughly 110 resilient people.",
+  "Big Diomede remains a military outpost with zero civilian residents living there today.",
+  "Tracking this gap has changed over the last 150 years of shifting borders.",
+  "Living here means your neighbor is literally in a different day of life.",
+  "It is the only place where time is physically split by a border."
+ ]
+}

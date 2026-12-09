@@ -2,343 +2,301 @@
  "day": "2026-12-09",
  "slot": 1,
  "fps": 24,
- "total": 71.524,
+ "total": 65.227,
  "shots": [
   {
    "i": 0,
    "start": 0.0,
-   "end": 4.38,
+   "end": 4.55,
    "spec": {
     "type": "folha",
     "kind": "map",
-    "title": "Baarle Border Maze",
+    "title": "Madha Enclave",
     "draw": {
      "kind": "map",
-     "focus": "western europe",
+     "focus": "middle east",
      "highlight": [
-      "Belgium",
-      "Netherlands"
+      "Oman",
+      "United Arab Emirates"
      ],
      "pins": [
-      "Baarle"
+      "Madha"
      ],
-     "arrows": []
+     "arrows": [
+      [
+       "United Arab Emirates",
+       "Madha"
+      ]
+     ]
     },
-    "frames": 105,
+    "frames": 109,
     "seed": 0,
     "tex": "tex/00.png"
    }
   },
   {
    "i": 1,
-   "start": 4.38,
-   "end": 8.237,
+   "start": 4.55,
+   "end": 10.281,
    "spec": {
-    "type": "quote",
-    "lines": [
-     "ONE VILLAGE",
-     "TWO COUNTRIES"
-    ],
-    "highlight": "VILLAGE",
-    "frames": 93,
-    "seed": 0
+    "type": "folha",
+    "kind": "map",
+    "title": "Oman Inside UAE",
+    "draw": {
+     "kind": "map",
+     "focus": "middle east",
+     "highlight": [
+      "Madha"
+     ],
+     "pins": [
+      "Madha"
+     ],
+     "arrows": []
+    },
+    "frames": 138,
+    "seed": 0,
+    "tex": "tex/01.png"
    }
   },
   {
    "i": 2,
-   "start": 8.237,
-   "end": 12.576,
+   "start": 10.281,
+   "end": 16.663,
    "spec": {
-    "type": "folha",
-    "kind": "map",
-    "title": "Belgian Exclaves",
-    "draw": {
-     "kind": "map",
-     "focus": "western europe",
-     "highlight": [
-      "Belgium"
-     ],
-     "pins": [
-      "Baarle-Hertog"
-     ],
-     "arrows": []
-    },
-    "frames": 104,
-    "seed": 0,
-    "tex": "tex/02.png"
+    "type": "quote",
+    "lines": [
+     "Tribes in 1969",
+     "chose which",
+     "flag to follow"
+    ],
+    "highlight": "1969",
+    "frames": 153,
+    "seed": 0
    }
   },
   {
    "i": 3,
-   "start": 12.576,
-   "end": 16.775,
+   "start": 16.663,
+   "end": 22.091,
    "spec": {
     "type": "quote",
     "lines": [
-     "ENCLAVES INSIDE",
-     "ENCLAVES"
+     "residents live",
+     "inside this",
+     "isolated desert",
+     "territory"
     ],
-    "highlight": "ENCLAVES",
-    "frames": 101,
+    "highlight": "residents",
+    "frames": 130,
     "seed": 0
    }
   },
   {
    "i": 4,
-   "start": 16.775,
-   "end": 22.055,
+   "start": 22.091,
+   "end": 26.686,
    "spec": {
-    "type": "news",
-    "paper": {
-     "headline": [
-      "TREATY SIGNED",
-      "IN 1843",
-      "BORDER FIXED"
-     ],
-     "circle": "1843",
-     "sub": "Treaty of Maastricht turns medieval land leases into borders."
-    },
-    "frames": 127,
-    "seed": 0
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Border Check",
+    "name": "CHECK",
+    "display": "12:00",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Police Post",
+      "sub": "Omani jurisdiction"
+     },
+     {
+      "label": "UAE Desert",
+      "sub": "Surrounding roads"
+     }
+    ],
+    "frames": 110,
+    "seed": 4
    }
   },
   {
    "i": 5,
-   "start": 22.055,
-   "end": 26.132,
+   "start": 26.686,
+   "end": 30.894,
    "spec": {
     "type": "folha",
     "kind": "map",
-    "title": "Divided Town",
+    "title": "Nahwa Inside Madha",
     "draw": {
      "kind": "map",
-     "focus": "western europe",
+     "focus": "middle east",
      "highlight": [
-      "Belgium",
-      "Netherlands"
+      "Nahwa"
      ],
      "pins": [
-      "Baarle-Nassau",
-      "Baarle-Hertog"
+      "Nahwa"
      ],
      "arrows": []
     },
-    "frames": 98,
+    "frames": 101,
     "seed": 0,
     "tex": "tex/05.png"
    }
   },
   {
    "i": 6,
-   "start": 26.132,
-   "end": 31.084,
+   "start": 30.894,
+   "end": 35.996,
    "spec": {
-    "type": "bars",
-    "title": "POPULATION\nBY TOWN",
-    "subtitle": "{:,} residents",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "Nassau",
-      "value": 7000.0
-     },
-     {
-      "label": "Hertog",
-      "value": 3000.0
-     }
-    ],
-    "hero": 0,
-    "frames": 119,
-    "seed": 0
+    "type": "folha",
+    "kind": "map",
+    "title": "Counter-Enclave",
+    "draw": {
+     "kind": "map",
+     "focus": "middle east",
+     "highlight": [
+      "Nahwa"
+     ],
+     "pins": [
+      "Nahwa"
+     ],
+     "arrows": [
+      [
+       "Madha",
+       "Nahwa"
+      ]
+     ]
+    },
+    "frames": 122,
+    "seed": 0,
+    "tex": "tex/06.png"
    }
   },
   {
    "i": 7,
-   "start": 31.084,
-   "end": 35.735,
+   "start": 35.996,
+   "end": 39.934,
    "spec": {
-    "type": "objeto",
-    "object": "notebook",
-    "title": "Front Door Rule",
-    "name": "Town Code",
-    "display": "Country set by main front door location.",
-    "fill": 0.8,
-    "callouts": [
-     {
-      "label": "House Number",
-      "sub": "Shows national flag"
-     },
-     {
-      "label": "Tax Residence",
-      "sub": "Based on door location"
-     }
+    "type": "quote",
+    "lines": [
+     "40 people live",
+     "in this tiny",
+     "counter-enclave",
+     "of Nahwa"
     ],
-    "frames": 112,
-    "seed": 7
-   }
-  },
-  {
-   "i": 8,
-   "start": 35.735,
-   "end": 40.741,
-   "spec": {
-    "type": "line",
-    "title": "TAX SAVINGS",
-    "subtitle": "Annual tax in USD",
-    "fmt": "{:,}",
-    "points": [
-     12000.0,
-     10000.0,
-     8000.0,
-     5000.0
-    ],
-    "x_labels": [
-     "1995",
-     "2026"
-    ],
-    "frames": 120,
+    "highlight": "40",
+    "frames": 95,
     "seed": 0
    }
   },
   {
-   "i": 9,
-   "start": 40.741,
-   "end": 45.338,
+   "i": 8,
+   "start": 39.934,
+   "end": 44.719,
    "spec": {
     "type": "objeto",
-    "object": "alarm_clock",
-    "title": "Closing Time",
-    "name": "Dutch Law",
-    "display": "18:00",
-    "fill": 0.5,
+    "object": "notebook",
+    "title": "Border Sign",
+    "name": "NOTICE",
+    "display": "WELCOME",
+    "fill": 0.8,
     "callouts": [
      {
-      "label": "Dutch Side",
-      "sub": "Must close at 18:00"
+      "label": "Sign Post",
+      "sub": "Marks transition"
      },
      {
-      "label": "Belgian Side",
-      "sub": "Stays open later"
+      "label": "Rule Change",
+      "sub": "Shifts to UAE"
      }
     ],
-    "frames": 110,
+    "frames": 115,
+    "seed": 8
+   }
+  },
+  {
+   "i": 9,
+   "start": 44.719,
+   "end": 49.959,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "Cross Border Mail",
+    "name": "POST",
+    "display": "OFFICIAL",
+    "fill": 0.4,
+    "callouts": [
+     {
+      "label": "Postal Route",
+      "sub": "Passes checkpoints"
+     },
+     {
+      "label": "Dispatch",
+      "sub": "Requires clearance"
+     }
+    ],
+    "frames": 126,
     "seed": 9
    }
   },
   {
    "i": 10,
-   "start": 45.338,
-   "end": 49.894,
+   "start": 49.959,
+   "end": 54.686,
    "spec": {
-    "type": "folha",
-    "kind": "map",
-    "title": "Postal Route",
-    "draw": {
-     "kind": "map",
-     "focus": "western europe",
-     "highlight": [
-      "Belgium",
-      "Netherlands"
-     ],
-     "pins": [
-      "Baarle"
-     ],
-     "arrows": [
-      [
-       "Baarle-Nassau",
-       "Baarle-Hertog"
-      ]
-     ]
-    },
-    "frames": 109,
-    "seed": 0,
-    "tex": "tex/10.png"
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "Fuel Pricing",
+    "name": "RATE",
+    "display": "$2.50",
+    "fill": 0.6,
+    "callouts": [
+     {
+      "label": "Local Rate",
+      "sub": "Varies by country"
+     },
+     {
+      "label": "Currency",
+      "sub": "Local tender used"
+     }
+    ],
+    "frames": 113,
+    "seed": 10
    }
   },
   {
    "i": 11,
-   "start": 49.894,
-   "end": 53.619,
+   "start": 54.686,
+   "end": 59.875,
    "spec": {
-    "type": "objeto",
-    "object": "mug",
-    "title": "Café Border",
-    "name": "Baarle Bistro",
-    "display": "Hot Coffe",
-    "fill": 0.9,
-    "callouts": [
-     {
-      "label": "Belgian Table",
-      "sub": "Seated in Belgium"
-     },
-     {
-      "label": "Dutch Kitchen",
-      "sub": "Brewed in Netherlands"
-     }
+    "type": "line",
+    "title": "Border Harmony",
+    "subtitle": "Cooperation index over years",
+    "fmt": "{:,}",
+    "points": [
+     50.0,
+     65.0,
+     80.0,
+     95.0
     ],
-    "frames": 89,
-    "seed": 11
+    "x_labels": [
+     "1970",
+     "2026"
+    ],
+    "frames": 125,
+    "seed": 0
    }
   },
   {
    "i": 12,
-   "start": 53.619,
-   "end": 59.944,
-   "spec": {
-    "type": "bars",
-    "title": "LAND AREA\nCOMPARISON",
-    "subtitle": "{:,} sq km",
-    "fmt": "{:,}",
-    "items": [
-     {
-      "label": "Dutch",
-      "value": 60.0
-     },
-     {
-      "label": "Belgium",
-      "value": 7.0
-     }
-    ],
-    "hero": 1,
-    "frames": 152,
-    "seed": 0
-   }
-  },
-  {
-   "i": 13,
-   "start": 59.944,
-   "end": 65.602,
-   "spec": {
-    "type": "line",
-    "title": "ANNUAL TOURISTS",
-    "subtitle": "Visitors per year",
-    "fmt": "{:,}",
-    "points": [
-     50000.0,
-     100000.0,
-     150000.0,
-     200000.0
-    ],
-    "x_labels": [
-     "2000",
-     "2026"
-    ],
-    "frames": 136,
-    "seed": 0
-   }
-  },
-  {
-   "i": 14,
-   "start": 65.602,
-   "end": 71.524,
+   "start": 59.875,
+   "end": 65.227,
    "spec": {
     "type": "quote",
     "lines": [
-     "BORDERS ARE",
-     "LIVING PUZZLES"
+     "Borders",
+     "Fold Inside",
+     "Each Other"
     ],
-    "highlight": "PUZZLES",
-    "frames": 142,
+    "highlight": "Fold",
+    "frames": 128,
     "seed": 0
    }
   }

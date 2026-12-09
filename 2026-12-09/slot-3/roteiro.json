@@ -1,0 +1,250 @@
+{
+ "topic": "The 24-hour time zone jump between Little Diomede and Big Diomede",
+ "title": "The Islands Where Yesterday Is Only One Mile Away",
+ "character": "Narrator, Geographer",
+ "retention_devices": "Peak is the 21-hour gap explanation. Re-hooks at beat 5 and 10 maintain curiosity.",
+ "beats": [
+  {
+   "say": "These two islands are only 2.4 miles apart but 21 hours away.",
+   "emotion": "Surprise",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Bering Strait",
+    "draw": {
+     "kind": "map",
+     "focus": "pacific",
+     "highlight": [
+      "Little Diomede",
+      "Big Diomede"
+     ],
+     "pins": [
+      "Diomede Islands"
+     ],
+     "arrows": [
+      [
+       "Little Diomede",
+       "Big Diomede"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "They sit in the middle of the chilly Bering Strait, divided by history.",
+   "emotion": "Neutral",
+   "shot": {
+    "type": "bars",
+    "title": "DISTANCE IN",
+    "subtitle": "Distance",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Gap",
+      "value": 2.4
+     },
+     {
+      "label": "Coast",
+      "value": 25.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "The International Date Line passes directly through the water between these frozen rocks.",
+   "emotion": "Curiosity",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "The Date Line",
+    "draw": {
+     "kind": "map",
+     "focus": "pacific",
+     "highlight": [
+      "United States",
+      "Russia"
+     ],
+     "pins": [],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Little Diomede is American soil, while Big Diomede belongs to the Russian federation.",
+   "emotion": "Neutral",
+   "shot": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "Island Sovereignty",
+    "name": "Territory",
+    "display": "USA-RUS",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Little Diomede",
+      "sub": "United States"
+     },
+     {
+      "label": "Big Diomede",
+      "sub": "Russia"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In the winter, the ice forms a bridge connecting these two distinct worlds.",
+   "emotion": "Awe",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "ICE BRIDGE",
+      "FORMS IN",
+      "BERING STRAIT"
+     ],
+     "circle": "ICE BRIDGE",
+     "sub": "A frozen path connects the two islands during cold winter months."
+    }
+   }
+  },
+  {
+   "say": "If you walked across that ice, you would cross the world's strangest border.",
+   "emotion": "Intrigue",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Walking Route",
+    "draw": {
+     "kind": "map",
+     "focus": "pacific",
+     "highlight": [
+      "Diomede Islands"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "Little Diomede",
+       "Big Diomede"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "When it is Monday morning on the American side, it is Tuesday on Russia.",
+   "emotion": "Confusion",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "Time Zone Shift",
+    "name": "Local Time",
+    "display": "8:00 AM",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Little Diomede",
+      "sub": "Monday"
+     },
+     {
+      "label": "Big Diomede",
+      "sub": "Tuesday"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The total population on the American island is roughly 110 resilient people.",
+   "emotion": "Neutral",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "American island",
+     "is roughly 110",
+     "resilient",
+     "people"
+    ],
+    "highlight": "110"
+   }
+  },
+  {
+   "say": "Big Diomede remains a military outpost with zero civilian residents living there today.",
+   "emotion": "Serious",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "Island Status",
+    "name": "Population",
+    "display": "0 people",
+    "fill": 0.1,
+    "callouts": [
+     {
+      "label": "Big Diomede",
+      "sub": "Military restricted zone"
+     },
+     {
+      "label": "Status",
+      "sub": "No civilian access"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tracking this gap has changed over the last 150 years of shifting borders.",
+   "emotion": "Reflective",
+   "shot": {
+    "type": "line",
+    "title": "Time Difference",
+    "subtitle": "Hours",
+    "fmt": "{:,}",
+    "points": [
+     20.0,
+     21.0,
+     21.0,
+     21.0
+    ],
+    "x_labels": [
+     "1874",
+     "2026"
+    ]
+   }
+  },
+  {
+   "say": "Living here means your neighbor is literally in a different day of life.",
+   "emotion": "Wonder",
+   "shot": {
+    "type": "objeto",
+    "object": "hourglass",
+    "title": "A Day Apart",
+    "name": "Time Gap",
+    "display": "21 Hours",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Monday",
+      "sub": "Westward view"
+     },
+     {
+      "label": "Tuesday",
+      "sub": "Eastward view"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It is the only place where time is physically split by a border.",
+   "emotion": "Deep",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Time is only",
+     "a line drawn",
+     "on a map"
+    ],
+    "highlight": "line"
+   }
+  }
+ ],
+ "words": 155,
+ "angulo": "a place with a strange relation to time (time zones, date line, a town with two clocks)"
+}

@@ -1,0 +1,303 @@
+{
+ "topic": "The Salento Peninsula border anomaly",
+ "title": "The Border That Zig-Zags Through One Single House",
+ "character": "None",
+ "retention_devices": "Peak at beat 10. Beats 4, 7, 9 re-hook with curiosity about history and daily survival.",
+ "beats": [
+  {
+   "say": "This house in Baarle-Nassau is split by a border.",
+   "emotion": "shock",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Baarle-Hertog",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "pins": [
+      "Baarle-Nassau"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "Look closely at this map of the complex border lines.",
+   "emotion": "wonder",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Complex Border",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "Belgium",
+       "Netherlands"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "It is not one straight line but a scattered puzzle.",
+   "emotion": "calm",
+   "shot": {
+    "type": "bars",
+    "title": "EXCLAVES",
+    "subtitle": "Total land segments",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Hertog",
+      "value": 22.0
+     },
+     {
+      "label": "Nassau",
+      "value": 8.0
+     }
+    ],
+    "hero": 0
+   }
+  },
+  {
+   "say": "There are 22 distinct parcels belonging to Belgian soil here.",
+   "emotion": "neutral",
+   "shot": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "LOCAL GAZETTE",
+      "22 ENCLAVES",
+      "FOUND TODAY"
+     ],
+     "circle": "22 ENCLAVES",
+     "sub": "The local authorities confirm the exact count of the parcels."
+    }
+   }
+  },
+  {
+   "say": "Back in 1198, two leaders divided these lands by land deeds.",
+   "emotion": "serious",
+   "shot": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "",
+    "name": "Land Deeds",
+    "display": "1198",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Henry I",
+      "sub": "Duke of Brabant"
+     },
+     {
+      "label": "Godfrey",
+      "sub": "Lord of Breda"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Their medieval agreement was meant to last for centuries ahead.",
+   "emotion": "thoughtful",
+   "shot": {
+    "type": "line",
+    "title": "Time Span",
+    "subtitle": "Years since 1198",
+    "fmt": "{:,}",
+    "points": [
+     0.0,
+     200.0,
+     400.0,
+     600.0,
+     828.0
+    ],
+    "x_labels": [
+     "1198",
+     "2026"
+    ]
+   }
+  },
+  {
+   "say": "So, citizens today live with a very strange daily reality.",
+   "emotion": "curious",
+   "shot": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "",
+    "name": "Local Time",
+    "display": "6:40",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Border Time",
+      "sub": "Rules apply by door"
+     },
+     {
+      "label": "Tax Laws",
+      "sub": "Determined by room"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your house address determines which country collects your yearly taxes.",
+   "emotion": "amused",
+   "shot": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "",
+    "name": "Tax Rate",
+    "display": "$4,200",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Belgian Side",
+      "sub": "Lower house taxes"
+     },
+     {
+      "label": "Dutch Side",
+      "sub": "Lower shop taxes"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mail must reach specific doors to be delivered on time.",
+   "emotion": "neutral",
+   "shot": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "",
+    "name": "Postage",
+    "display": "2026",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Two Stamps",
+      "sub": "Often required"
+     },
+     {
+      "label": "Sorting",
+      "sub": "Local mailman"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The peak absurdity is the house split by the border.",
+   "emotion": "surprise",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "House Location",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [
+      "The House"
+     ],
+     "arrows": []
+    }
+   }
+  },
+  {
+   "say": "The front door sits in Belgium for tax code reasons.",
+   "emotion": "witty",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "The front door",
+     "sits in Belgium",
+     "for tax code",
+     "reasons"
+    ],
+    "highlight": "Belgium"
+   }
+  },
+  {
+   "say": "The kitchen sits in the Netherlands for simple postal delivery.",
+   "emotion": "calm",
+   "shot": {
+    "type": "line",
+    "title": "Kitchen Zone",
+    "subtitle": "Dutch territory",
+    "fmt": "{}%",
+    "points": [
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "x_labels": [
+     "Start",
+     "End"
+    ]
+   }
+  },
+  {
+   "say": "They walk across the floor to cross an international frontier.",
+   "emotion": "witty",
+   "shot": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Room Borders",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "Kitchen",
+       "Door"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "say": "Lines on paper do not always match the living world.",
+   "emotion": "wise",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Lines on paper",
+     "do not dictate",
+     "the real world"
+    ],
+    "highlight": "real"
+   }
+  },
+  {
+   "say": "The map is just a guide for human invention today.",
+   "emotion": "reflective",
+   "shot": {
+    "type": "quote",
+    "lines": [
+     "Map is just",
+     "a guide for",
+     "human thought"
+    ],
+    "highlight": "guide"
+   }
+  }
+ ],
+ "words": 150,
+ "angulo": "a border that makes no sense on the map, and the old reason behind it"
+}

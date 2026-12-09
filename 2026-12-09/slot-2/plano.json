@@ -1,0 +1,350 @@
+{
+ "day": "2026-12-09",
+ "slot": 2,
+ "fps": 24,
+ "total": 63.504,
+ "shots": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.548,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Baarle-Hertog",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "pins": [
+      "Baarle-Nassau"
+     ],
+     "arrows": []
+    },
+    "frames": 85,
+    "seed": 43,
+    "tex": "tex/00.png"
+   }
+  },
+  {
+   "i": 1,
+   "start": 3.548,
+   "end": 7.54,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Complex Border",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "Belgium",
+       "Netherlands"
+      ]
+     ]
+    },
+    "frames": 96,
+    "seed": 43,
+    "tex": "tex/01.png"
+   }
+  },
+  {
+   "i": 2,
+   "start": 7.54,
+   "end": 11.047,
+   "spec": {
+    "type": "bars",
+    "title": "EXCLAVES",
+    "subtitle": "Total land segments",
+    "fmt": "{:,}",
+    "items": [
+     {
+      "label": "Hertog",
+      "value": 22.0
+     },
+     {
+      "label": "Nassau",
+      "value": 8.0
+     }
+    ],
+    "hero": 0,
+    "frames": 84,
+    "seed": 43
+   }
+  },
+  {
+   "i": 3,
+   "start": 11.047,
+   "end": 15.64,
+   "spec": {
+    "type": "news",
+    "paper": {
+     "headline": [
+      "LOCAL GAZETTE",
+      "22 ENCLAVES",
+      "FOUND TODAY"
+     ],
+     "circle": "22 ENCLAVES",
+     "sub": "The local authorities confirm the exact count of the parcels."
+    },
+    "frames": 110,
+    "seed": 43
+   }
+  },
+  {
+   "i": 4,
+   "start": 15.64,
+   "end": 20.969,
+   "spec": {
+    "type": "objeto",
+    "object": "notebook",
+    "title": "",
+    "name": "Land Deeds",
+    "display": "1198",
+    "fill": 0.5,
+    "callouts": [
+     {
+      "label": "Henry I",
+      "sub": "Duke of Brabant"
+     },
+     {
+      "label": "Godfrey",
+      "sub": "Lord of Breda"
+     }
+    ],
+    "frames": 128,
+    "seed": 47
+   }
+  },
+  {
+   "i": 5,
+   "start": 20.969,
+   "end": 25.557,
+   "spec": {
+    "type": "line",
+    "title": "Time Span",
+    "subtitle": "Years since 1198",
+    "fmt": "{:,}",
+    "points": [
+     0.0,
+     200.0,
+     400.0,
+     600.0,
+     828.0
+    ],
+    "x_labels": [
+     "1198",
+     "2026"
+    ],
+    "frames": 110,
+    "seed": 43
+   }
+  },
+  {
+   "i": 6,
+   "start": 25.557,
+   "end": 30.103,
+   "spec": {
+    "type": "objeto",
+    "object": "alarm_clock",
+    "title": "",
+    "name": "Local Time",
+    "display": "6:40",
+    "fill": 0.8,
+    "callouts": [
+     {
+      "label": "Border Time",
+      "sub": "Rules apply by door"
+     },
+     {
+      "label": "Tax Laws",
+      "sub": "Determined by room"
+     }
+    ],
+    "frames": 109,
+    "seed": 49
+   }
+  },
+  {
+   "i": 7,
+   "start": 30.103,
+   "end": 34.991,
+   "spec": {
+    "type": "objeto",
+    "object": "price_tag",
+    "title": "",
+    "name": "Tax Rate",
+    "display": "$4,200",
+    "fill": 0.3,
+    "callouts": [
+     {
+      "label": "Belgian Side",
+      "sub": "Lower house taxes"
+     },
+     {
+      "label": "Dutch Side",
+      "sub": "Lower shop taxes"
+     }
+    ],
+    "frames": 117,
+    "seed": 50
+   }
+  },
+  {
+   "i": 8,
+   "start": 34.991,
+   "end": 39.038,
+   "spec": {
+    "type": "objeto",
+    "object": "envelope",
+    "title": "",
+    "name": "Postage",
+    "display": "2026",
+    "fill": 1.0,
+    "callouts": [
+     {
+      "label": "Two Stamps",
+      "sub": "Often required"
+     },
+     {
+      "label": "Sorting",
+      "sub": "Local mailman"
+     }
+    ],
+    "frames": 97,
+    "seed": 51
+   }
+  },
+  {
+   "i": 9,
+   "start": 39.038,
+   "end": 42.552,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "House Location",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [
+      "The House"
+     ],
+     "arrows": []
+    },
+    "frames": 84,
+    "seed": 43,
+    "tex": "tex/09.png"
+   }
+  },
+  {
+   "i": 10,
+   "start": 42.552,
+   "end": 46.3,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "The front door",
+     "sits in Belgium",
+     "for tax code",
+     "reasons"
+    ],
+    "highlight": "Belgium",
+    "frames": 90,
+    "seed": 43
+   }
+  },
+  {
+   "i": 11,
+   "start": 46.3,
+   "end": 50.854,
+   "spec": {
+    "type": "line",
+    "title": "Kitchen Zone",
+    "subtitle": "Dutch territory",
+    "fmt": "{}%",
+    "points": [
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "x_labels": [
+     "Start",
+     "End"
+    ],
+    "frames": 109,
+    "seed": 43
+   }
+  },
+  {
+   "i": 12,
+   "start": 50.854,
+   "end": 54.979,
+   "spec": {
+    "type": "folha",
+    "kind": "map",
+    "title": "Room Borders",
+    "draw": {
+     "kind": "map",
+     "focus": "western europe",
+     "highlight": [
+      "Baarle-Nassau"
+     ],
+     "pins": [],
+     "arrows": [
+      [
+       "Kitchen",
+       "Door"
+      ]
+     ]
+    },
+    "frames": 99,
+    "seed": 43,
+    "tex": "tex/12.png"
+   }
+  },
+  {
+   "i": 13,
+   "start": 54.979,
+   "end": 58.935,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Lines on paper",
+     "do not dictate",
+     "the real world"
+    ],
+    "highlight": "real",
+    "frames": 95,
+    "seed": 43
+   }
+  },
+  {
+   "i": 14,
+   "start": 58.935,
+   "end": 63.504,
+   "spec": {
+    "type": "quote",
+    "lines": [
+     "Map is just",
+     "a guide for",
+     "human thought"
+    ],
+    "highlight": "guide",
+    "frames": 110,
+    "seed": 43
+   }
+  }
+ ]
+}

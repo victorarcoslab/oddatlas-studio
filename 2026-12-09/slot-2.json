@@ -1,0 +1,62 @@
+{
+ "slot": 2,
+ "day": "2026-12-09",
+ "title": "Why does a border run through this house in Baarle-Nassau?",
+ "description": "Medieval land deeds created 22 scattered Belgian enclaves inside a Dutch town. Today, some residents live in houses split by an international border where the front door determines their taxes.\n\nFor education and entertainment only. Maps are simplified illustrations based on Natural Earth data (public domain). Script, 3D scenes and narration were produced with the help of AI tools.\n\n#shorts #geography #maps",
+ "tags": [
+  "baarle-nassau",
+  "baarle-hertog",
+  "netherlands",
+  "belgium",
+  "enclave",
+  "weird borders",
+  "geography",
+  "map facts",
+  "odd atlas",
+  "europe"
+ ],
+ "topic": "The Salento Peninsula border anomaly",
+ "roteiro_title": "The Border That Zig-Zags Through One Single House",
+ "qa": {
+  "ok": true,
+  "duracao": 63.5,
+  "problemas": [],
+  "avisos": [
+   "números na tela que a narração não diz: [8.0]"
+  ]
+ },
+ "tomadas": [
+  "folha",
+  "folha",
+  "bars",
+  "news",
+  "objeto",
+  "line",
+  "objeto",
+  "objeto",
+  "objeto",
+  "folha",
+  "quote",
+  "line",
+  "folha",
+  "quote",
+  "quote"
+ ],
+ "narracao": [
+  "This house in Baarle-Nassau is split by a border.",
+  "Look closely at this map of the complex border lines.",
+  "It is not one straight line but a scattered puzzle.",
+  "There are 22 distinct parcels belonging to Belgian soil here.",
+  "Back in 1198, two leaders divided these lands by land deeds.",
+  "Their medieval agreement was meant to last for centuries ahead.",
+  "So, citizens today live with a very strange daily reality.",
+  "Your house address determines which country collects your yearly taxes.",
+  "Mail must reach specific doors to be delivered on time.",
+  "The peak absurdity is the house split by the border.",
+  "The front door sits in Belgium for tax code reasons.",
+  "The kitchen sits in the Netherlands for simple postal delivery.",
+  "They walk across the floor to cross an international frontier.",
+  "Lines on paper do not always match the living world.",
+  "The map is just a guide for human invention today."
+ ]
+}
