@@ -1,0 +1,29 @@
+{
+ "day": "2026-12-09",
+ "videos": [
+  {
+   "slot": 1,
+   "id": "35bQbLYoVjE",
+   "title": "Why Is Emirati Nahwa Inside an Omani Enclave?",
+   "topic": "Madha Sultanate Exclave in UAE Geography",
+   "publish_at": "2026-12-09T12:40:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 2,
+   "id": "1eVWbhRrSQU",
+   "title": "Why does a border run through this house in Baarle-Nassau?",
+   "topic": "The Salento Peninsula border anomaly",
+   "publish_at": "2026-12-09T16:40:00+00:00",
+   "estilo": "cena3d"
+  },
+  {
+   "slot": 3,
+   "id": "8GHCzwch_zQ",
+   "title": "How are the Diomede Islands 2.4 miles but 21 hours apart?",
+   "topic": "The 24-hour time zone jump between Little Diomede and Big Diomede",
+   "publish_at": "2026-12-09T20:40:00+00:00",
+   "estilo": "cena3d"
+  }
+ ]
+}
