@@ -1,0 +1,37 @@
+{
+ "nome": "Odd Atlas",
+ "nicho": "the strangest borders, places and maps on Earth, explained",
+ "formato": "one real odd place, border, enclave, island or map fact, located on a map, with the surprising reason behind it.",
+ "cenas": [
+  "map",
+  "number",
+  "versus",
+  "travel",
+  "think",
+  "clue",
+  "timer",
+  "chart",
+  "react"
+ ],
+ "props": [
+  "globe",
+  "flag",
+  "island",
+  "mountain",
+  "house",
+  "ship",
+  "plane",
+  "key",
+  "clock",
+  "sun"
+ ],
+ "categoria": 27,
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#oddatlas"
+ ],
+ "ideias": "Examples of the kind: Baarle-Nassau, Point Roberts, the Diomede islands.",
+ "voz": "am_michael",
+ "evitar": []
+}
