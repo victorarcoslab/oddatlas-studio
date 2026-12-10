@@ -32,6 +32,52 @@
   "#oddatlas"
  ],
  "ideias": "Examples of the kind: Baarle-Nassau, Point Roberts, the Diomede islands.",
- "voz": "am_michael",
- "evitar": []
+ "voz": "af_bella",
+ "evitar": [],
+ "visual": {
+  "palette": {
+   "bg": "#E3F4F4",
+   "wall": "#D6EEEE",
+   "floor": "#B8DDD6",
+   "capHi": "#3DE0D0",
+   "hair": "#C68B4B",
+   "hairHi": "#DDA466",
+   "skin": "#F2C6A6",
+   "cyan": "#3DE0D0"
+  },
+  "host": {
+   "hair": "bun"
+  },
+  "salas": [
+   "window",
+   "shelf"
+  ],
+  "capY": 1400,
+  "acentos": [
+   {
+    "shirt": "#E07A2E",
+    "shirtShade": "#C46624"
+   },
+   {
+    "shirt": "#2E8BE0",
+    "shirtShade": "#2473C0"
+   },
+   {
+    "shirt": "#D94A6A",
+    "shirtShade": "#BC3D5A"
+   }
+  ],
+  "musica": {
+   "tipo": "bed",
+   "bpm": [
+    104,
+    112
+   ],
+   "tons": [
+    2,
+    5,
+    7
+   ]
+  }
+ }
 }
