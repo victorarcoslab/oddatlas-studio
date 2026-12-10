@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-10",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-10T00:20:04+00:00",
+ "title": "Why Brazil is Actually Taller Than Chile",
+ "topic": "How geographic illusions hide Brazil's true immense scale",
+ "duration": 793.3,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "366.30: on-screen text 'EAST VS WEST?' and 'NEW VERTICAL SCALE?' overlaps the character graphic",
+   "405.90: empty or broken frame (missing background and character assets)"
+  ]
+ },
+ "words": 1788,
+ "minutos_de_maquina": 28.6,
+ "video_id": "vrLZQu9w5Vk",
+ "url": "https://youtu.be/vrLZQu9w5Vk",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
