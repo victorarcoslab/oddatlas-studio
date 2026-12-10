@@ -1,0 +1,117 @@
+{
+ "title": "The island that switches countries twice a year",
+ "topic": "Pheasant Island joint sovereignty",
+ "voice": "am_michael",
+ "description": "Discover Pheasant Island, a tiny river border land shared between Spain and France. Learn why its official owner swaps every six months.",
+ "tags": [
+  "Pheasant Island",
+  "Spain France border",
+  "geography facts",
+  "odd atlas",
+  "strangest borders",
+  "map facts",
+  "condominium territory",
+  "Bidasoa River"
+ ],
+ "speed": 1.05,
+ "lead": 0.4,
+ "outro": 0.8,
+ "gap": 0.22,
+ "music": "bed",
+ "sources": [
+  "https://www.bbc.com/news/world-europe-42526834",
+  "https://www.britannica.com/place/Pheasant-Island"
+ ],
+ "lines": [
+  {
+   "text": "An island that changes its country twice a year?",
+   "caps": "AN *ISLAND | THAT *CHANGES | ITS *COUNTRY | TWICE A *YEAR",
+   "scene": {
+    "type": "hook",
+    "prop": "island",
+    "action": "show",
+    "on": "island"
+   }
+  },
+  {
+   "text": "Sitting in a river between Spain and France,",
+   "caps": "SITTING *IN | A *RIVER | BETWEEN *SPAIN | AND *FRANCE",
+   "scene": {
+    "type": "map",
+    "prop": "flag",
+    "where": "west",
+    "big": "SPANISH",
+    "label": "BIDASOA RIVER",
+    "on": "Spain"
+   }
+  },
+  {
+   "text": "it belongs to Spain for six months,",
+   "caps": "IT *BELONGS | TO *SPAIN | FOR SIX *MONTHS",
+   "scene": {
+    "type": "number",
+    "prop": "flag",
+    "big": "6 MONTHS",
+    "label": "SPANISH RULE",
+    "on": "months"
+   }
+  },
+  {
+   "text": "then flips to French rule for six months!",
+   "caps": "THEN *FLIPS | TO FRENCH *RULE | FOR SIX *MONTHS",
+   "scene": {
+    "type": "timer",
+    "prop": "clock",
+    "labels": [
+     "FEB-JUL",
+     "AUG-JAN"
+    ],
+    "exit": false,
+    "on": "flips"
+   }
+  },
+  {
+   "text": "Signed over in sixteen fifty nine for peace,",
+   "caps": "SIGNED *OVER | IN *SIXTEEN | FIFTY *NINE | FOR *PEACE",
+   "scene": {
+    "type": "clue",
+    "prop": "key",
+    "label": "TREATY 1659",
+    "on": "peace"
+   }
+  },
+  {
+   "text": "but nobody is allowed to live here.",
+   "caps": "BUT *NOBODY | IS *ALLOWED | TO *LIVE | *HERE",
+   "scene": {
+    "type": "danger",
+    "prop": "house",
+    "label": "NO INHABITANTS",
+    "crack": true,
+    "on": "nobody"
+   }
+  },
+  {
+   "text": "So, which flag would you wave?",
+   "caps": "SO, *WHICH | *FLAG WOULD | YOU *WAVE",
+   "scene": {
+    "type": "outro",
+    "prop": "flag",
+    "exit": true,
+    "on": "flag"
+   }
+  }
+ ],
+ "factcheck": {
+  "ok": true,
+  "problems": []
+ },
+ "duracao": 18.741,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "8.25: giant stray caption text 'MONTH' covers the graphic",
+   "9.25: clock label incorrectly reads 'FEB-JUL' instead of 'AUG-JAN' under 'TO FRENCH RULE'"
+  ]
+ }
+}
