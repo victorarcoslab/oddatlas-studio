@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-11",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-11T09:54:09+00:00",
+ "title": "Why Brazil Is Actually Taller Than Chile",
+ "topic": "Visual illusions in map projections and South American geographical scale",
+ "duration": 836.3,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "512.05: graphic and subtitle state '47 MILES' instead of the 78-mile difference stated in the narration",
+   "595.65: label box 'EVERY DIRECTION' covers the character's face"
+  ]
+ },
+ "words": 1870,
+ "minutos_de_maquina": 33.7,
+ "video_id": "IcMYl_rRlzo",
+ "url": "https://youtu.be/IcMYl_rRlzo",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
