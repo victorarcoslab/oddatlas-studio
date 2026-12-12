@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-12",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-12T06:48:08+00:00",
+ "title": "Why Brazil Is Taller Than Chile",
+ "topic": "How Brazil's massive width creates a map optical illusion hiding its height",
+ "duration": 825.4,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "442.90: label covers caption text",
+   "525.30: image shows 39 degrees but narration says thirty-eight",
+   "587.10: image labeled Brazil contradicts caption about Chile",
+   "731.30: text shows 2,684 miles which contradicts the 2,731 mile length established earlier",
+   "772.50: label covers caption text"
+  ]
+ },
+ "words": 1842,
+ "minutos_de_maquina": 32.1,
+ "video_id": "BylardTwEhc",
+ "url": "https://youtu.be/BylardTwEhc",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
