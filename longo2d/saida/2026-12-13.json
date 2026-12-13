@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-13",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-13T05:24:51+00:00",
+ "title": "Why Engineers Had to Curve This Four-Country Bridge",
+ "topic": "The curved bridge at Africa's impossible quadripoint",
+ "duration": 746.1,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "time: 9.35 - empty or broken frame showing only a placeholder clock icon",
+   "time: 252.45 - graphic states '135 M RIVER BORDER' which contradicts the narration stating the river is '400 meters wide'",
+   "time: 476.85 - the red X graphic covers and obscures the text label 'POINTS'"
+  ]
+ },
+ "words": 1962,
+ "minutos_de_maquina": 40.1,
+ "video_id": "L2Tv8OXG9HM",
+ "url": "https://youtu.be/L2Tv8OXG9HM",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
