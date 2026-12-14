@@ -1,8 +1,9 @@
 {
  "nome": "Odd Atlas",
  "nicho": "the strangest borders, places and maps on Earth, explained",
- "formato": "one real odd place, border, enclave, island or map fact, located on a map, with the surprising reason behind it.",
+ "formato": "'What happens if you...?' at ONE real odd border, enclave, island or place: put the viewer there doing something ordinary (crossing a room, ordering a coffee, moving a front door, taking a 20-minute walk) and show the surprising consequence, located on a map, with the real reason behind it.",
  "cenas": [
+  "hook",
   "map",
   "number",
   "versus",
@@ -79,5 +80,21 @@
     7
    ]
   }
+ },
+ "padrao": {
+  "medido_em": "2026-12-14",
+  "gancho": "Line 1 puts the viewer on the spot doing the ordinary thing ('You take one step, and you are in another country.'); scene 1 is the map with the pin on that exact place.",
+  "titulos": [
+   "What Happens If You Walk From Russia to the USA?",
+   "The Island That Swaps Countries Every 6 Months",
+   "The Library Where a Book Crosses a Border"
+  ],
+  "titulo_max": 48,
+  "titulo_proibido": [
+   "town trapped",
+   "hidden entirely",
+   "weirdest"
+  ],
+  "fora": "Cold War spy stories, engineering failures, company histories"
  }
 }
