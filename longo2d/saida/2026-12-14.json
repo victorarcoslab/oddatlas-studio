@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-14",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-14T04:39:49+00:00",
+ "title": "The 60-Mile Gap That Defeated the World's Longest Road",
+ "topic": "Why 19,000 miles of highway breaks at a 60-mile jungle gap",
+ "duration": 826.1,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "72.45: empty frame/missing illustration for construction",
+   "300.15: empty frame/missing illustration for drive shafts",
+   "610.65: empty frame/missing illustration for Pacific storms"
+  ]
+ },
+ "words": 1799,
+ "minutos_de_maquina": 36.8,
+ "video_id": "xL1bZGejsNw",
+ "url": "https://youtu.be/xL1bZGejsNw",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
