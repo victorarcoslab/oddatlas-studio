@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-16",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-16T06:48:55+00:00",
+ "title": "The Library Straddling the US-Canada Border",
+ "topic": "The international library sitting directly on the US-Canada border",
+ "duration": 706.1,
+ "qa_visual": {
+  "ok": true,
+  "problems": []
+ },
+ "words": 1766,
+ "minutos_de_maquina": 27.6,
+ "video_id": "cVLLOP4ZIwU",
+ "url": "https://youtu.be/cVLLOP4ZIwU",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
