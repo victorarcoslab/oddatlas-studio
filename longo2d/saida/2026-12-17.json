@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-17T01:09:02+00:00",
+ "title": "The 2-Mile Border Where Russia and the USA Almost Touch",
+ "topic": "How two islands 2.4 miles apart split Russia, America, and time",
+ "duration": 789.5,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "600.85: garbled text '100$ YEARS' on the calendar icon"
+  ]
+ },
+ "words": 1887,
+ "minutos_de_maquina": 43.4,
+ "video_id": "LlhKwqroQq8",
+ "url": "https://youtu.be/LlhKwqroQq8",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
