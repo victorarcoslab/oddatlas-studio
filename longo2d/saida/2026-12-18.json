@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-18",
+ "canal": "Odd Atlas",
+ "status": "publicado",
+ "at": "2026-12-18T18:25:26+00:00",
+ "title": "The Country Inside a Country Inside a Country",
+ "topic": "The origin and resolution of the world's only third-order enclave",
+ "duration": 823.9,
+ "qa_visual": {
+  "ok": false,
+  "problems": [
+   "72.10: graphic uses a red 'X' for Indian enclaves and a green check for Bangladeshi ones, contradicting the neutral narration; subtitle contains a repeated 'AND' from the previous frame",
+   "422.30: subtitle 'ACCOUNTS OR VALID' is a garbled fragment that does not form a coherent sentence with the surrounding frames",
+   "731.30: map label 'SANATAN PARA' contradicts the narration which identifies the plot as 'Dahala Khagrabari'"
+  ]
+ },
+ "words": 1903,
+ "minutos_de_maquina": 75.9,
+ "video_id": "OJ-FOkLS37g",
+ "url": "https://youtu.be/OJ-FOkLS37g",
+ "capa": "sem capa personalizada: capa: HTTP 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    ",
+ "etapa": "fim"
+}
